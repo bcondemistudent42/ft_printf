@@ -1,0 +1,5 @@
+je dois donc parcourir ma variable format, des le debut je dois commencer a la 
+print, si jamais je rencontre un %, japelle une fonction qui en fonction du charatcere derriere
+le pourcentage apelle une autre fonction qui le mets dans le format demander, 
+si il ny aucun % je continue simpleemnt jusque la fin de format
+si cest vide je return (nil);
