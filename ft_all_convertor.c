@@ -6,16 +6,18 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:13:33 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/21 14:30:49 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/21 18:27:24 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "the_header.h"
 
 int	ft_putchar(char c)
 {
 	return (write(1, &c, 1));
 }
 
-int	ft_putstr(char * str)
+int	ft_putstr(char *str)
 {
 	int	i;
 
@@ -27,21 +29,34 @@ int	ft_putstr(char * str)
 	}
 	return (i);
 }
-int ft_put_to_hexa(void *ptr)
+
+int	ft_int_to_hex(int *ptr, int verif)
 {
-	long int the_int;
-	char *my_base[16];
-	int len;
+	unsigned long	n;
+	char			*hexa_base;
+	char *output;
+
+	hexa_base = "0123456789abcdef";
+	n = (unsigned long)ptr;
+	if (verif == 0)
+		ft_putstr("0x");
+	if (n > 15)
+		ft_int_to_hex((void *)(int *)(n / 16), 1);
+	ft_putchar(hexa_base[n % 16]);
+	return (ft_len_hex(n));
+}
+
+int ft_len_hex(int n)
+{	
+	int	len;
 
 	len = 0;
-	my_base = "0123456789abcdef";
-	the_int = (long int)(&ptr);
-	
-	while (the_int > 15)
+	while (n > 15)
 	{
-		len += putchar(my_base[the_int %16]);
-		the_int = the_int / 16;
+		n = n / 16;
+		len++;
 	}
-	return (len);
-	
+	len++;
+	return (len + 1);
 }
+
