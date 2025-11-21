@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:34:25 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/21 18:27:35 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/21 19:29:28 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,6 @@ int	ft_putstr(char * str);
 
 int	ft_putchar(char c);
 
-int ft_len_hex(int n);
+int ft_len_hex(unsigned long n);
 
 #endif 

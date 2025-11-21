@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:13:33 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/21 18:27:24 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/21 19:31:38 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ int	ft_putstr(char *str)
 	i = 0;
 	while (str[i])
 	{
-		ft_putchar(str[i]);
+		write(1, &str[i], 1);
 		i++;
 	}
 	return (i);
@@ -46,17 +46,19 @@ int	ft_int_to_hex(int *ptr, int verif)
 	return (ft_len_hex(n));
 }
 
-int ft_len_hex(int n)
+int ft_len_hex(unsigned long n)
 {	
 	int	len;
 
 	len = 0;
-	while (n > 15)
+	while (n > 16)
 	{
 		n = n / 16;
 		len++;
 	}
-	len++;
 	return (len + 1);
 }
-
+// int main()
+// {
+// 	printf("%d", ft_len_hex(0x7ffc79d3cae9));
+// }
