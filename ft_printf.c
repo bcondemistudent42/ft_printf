@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 13:26:48 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 15:27:49 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 16:14:05 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,13 +36,13 @@ int	ft_printf(const char *format, ...)
 }
 
 // int main()
-// {	
+// {
 	// char *ptr;
 	// unsigned long *ptr1;
 	// char *	ptr2;
 	// int *ptr3;
-// 	printf("ma len == %d\n", ft_printf("%%\n"));
-// 	printf("la vrai len == %d\n", printf("%%\n"));
-// 	ft_printf("%u\n", -1);
-// 	printf("%u\n", -1);
+	// printf("%p" , NULL);
+	//printf("NULL", %s);
+	// ft_printf("%u\n", -1);
+	// printf("%u\n", -1);
 // }
