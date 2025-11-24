@@ -6,29 +6,11 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:13:33 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 15:19:27 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 15:26:04 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "the_header.h"
-
-int	ft_putchar(char c)
-{
-	return (write(1, &c, 1));
-}
-
-int	ft_putstr(char *str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-	{
-		write(1, &str[i], 1);
-		i++;
-	}
-	return (i);
-}
 
 int	ft_int_to_hex_maj(unsigned long ptr, int verif, int len)
 {
@@ -57,7 +39,7 @@ int	ft_int_to_hex(unsigned long ptr, int verif, int len)
 }
 
 int	ft_putnbr(int n, int len)
-{	
+{
 	if (n == -2147483648)
 	{
 		len += ft_putstr("-2147483648");
@@ -79,8 +61,8 @@ int	ft_putnbr(int n, int len)
 }
 
 int	ft_unsigned_putnbr(int n, int len)
-{	
-	unsigned int n2;
+{
+	unsigned int	n2;
 
 	n2 = (unsigned int)n;
 	if (n2 < 0)

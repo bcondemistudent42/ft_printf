@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 13:33:57 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 15:20:44 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 15:24:32 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ int	ft_which_format(char c, va_list arg)
 	if (c == '%')
 	{
 		ft_putchar('%');
-		return (1);		
+		return (1);
 	}
 	return ('0');
 }
