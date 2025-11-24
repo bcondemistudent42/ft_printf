@@ -13,7 +13,6 @@ AR = ar rcs
 
 OBJ =  $(SRC:.c=.o)
 
-
 $(NAME) : $(OBJ)
 	$(AR) $(NAME) $(OBJ)
 

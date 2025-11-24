@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:34:25 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 16:35:08 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 18:07:25 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,5 +33,7 @@ int	ft_putnbr(int n, int len);
 int	ft_unsigned_putnbr(int n, int len);
 
 int	ft_int_to_hex_maj(unsigned long ptr, int verif, int len);
+
+int	ft_printf(const char *format, ...);
 
 #endif 

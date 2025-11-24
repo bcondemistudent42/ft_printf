@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/24 15:26:18 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 16:36:19 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 18:07:15 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ int	ft_putstr(char *str)
 {
 	int	i;
 
+	if (!str)
+		return (ft_putstr("(null)"));
 	i = 0;
 	while (str[i])
 	{
