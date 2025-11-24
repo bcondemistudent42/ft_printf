@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:13:33 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/21 19:31:38 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 15:19:27 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,35 +30,70 @@ int	ft_putstr(char *str)
 	return (i);
 }
 
-int	ft_int_to_hex(int *ptr, int verif)
+int	ft_int_to_hex_maj(unsigned long ptr, int verif, int len)
 {
-	unsigned long	n;
 	char			*hexa_base;
-	char *output;
+
+	hexa_base = "0123456789ABCDEF";
+	if (verif == 0)
+		len += ft_putstr("0x");
+	if (ptr > 15)
+		len = ft_int_to_hex_maj(ptr / 16, 1, len);
+	len += ft_putchar(hexa_base[ptr % 16]);
+	return (len);
+}
+
+int	ft_int_to_hex(unsigned long ptr, int verif, int len)
+{
+	char			*hexa_base;
 
 	hexa_base = "0123456789abcdef";
-	n = (unsigned long)ptr;
 	if (verif == 0)
-		ft_putstr("0x");
-	if (n > 15)
-		ft_int_to_hex((void *)(int *)(n / 16), 1);
-	ft_putchar(hexa_base[n % 16]);
-	return (ft_len_hex(n));
+		len += ft_putstr("0x");
+	if (ptr > 15)
+		len = ft_int_to_hex(ptr / 16, 1, len);
+	len += ft_putchar(hexa_base[ptr % 16]);
+	return (len);
 }
 
-int ft_len_hex(unsigned long n)
+int	ft_putnbr(int n, int len)
 {	
-	int	len;
-
-	len = 0;
-	while (n > 16)
+	if (n == -2147483648)
 	{
-		n = n / 16;
-		len++;
+		len += ft_putstr("-2147483648");
+		return (len);
 	}
-	return (len + 1);
+	if (n < 0)
+	{
+		len += ft_putchar('-');
+		n *= -1;
+	}
+	if (n < 10)
+		len += ft_putchar((n % 10 + '0'));
+	if (n > 9)
+	{
+		len = ft_putnbr(n / 10, len);
+		len += ft_putchar((n % 10 + '0'));
+	}
+	return (len);
 }
-// int main()
-// {
-// 	printf("%d", ft_len_hex(0x7ffc79d3cae9));
-// }
+
+int	ft_unsigned_putnbr(int n, int len)
+{	
+	unsigned int n2;
+
+	n2 = (unsigned int)n;
+	if (n2 < 0)
+	{
+		len += ft_putchar('-');
+		n2 *= -1;
+	}
+	if (n2 < 10)
+		len += ft_putchar((n % 10 + '0'));
+	if (n2 > 9)
+	{
+		len = ft_putnbr(n2 / 10, len);
+		len += ft_putchar((n2 % 10 + '0'));
+	}
+	return (len);
+}

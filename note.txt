@@ -3,3 +3,4 @@ print, si jamais je rencontre un %, japelle une fonction qui en fonction du char
 le pourcentage apelle une autre fonction qui le mets dans le format demander, 
 si il ny aucun % je continue simpleemnt jusque la fin de format
 si cest vide je return (nil);
+hedge case return -1 si mon entry finis par %
