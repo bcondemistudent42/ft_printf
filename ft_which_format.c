@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 13:33:57 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 17:58:55 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 19:11:04 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,9 +27,9 @@ int	ft_which_format(char c, va_list arg)
 	if (c == 'u')
 		return (ft_unsigned_putnbr(va_arg(arg, unsigned int), 0));
 	if (c == 'x')
-		return (ft_int_to_hex((unsigned long)va_arg(arg, void *), 1, 0));
+		return (ft_int_to_hex(va_arg(arg, unsigned int), 1, 0));
 	if (c == 'X')
-		return (ft_int_to_hex_maj((unsigned long)va_arg(arg, void *), 1, 0));
+		return (ft_int_to_hex_maj(va_arg(arg, unsigned int), 1, 0));
 	if (c == '%')
 	{
 		ft_putchar('%');

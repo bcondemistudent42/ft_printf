@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:13:33 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 18:36:24 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 18:45:06 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,9 @@ int	ft_int_to_hex_maj(unsigned long ptr, int verif, int len)
 {
 	char			*hexa_base;
 
+	hexa_base = "0123456789ABCDEF";
 	if (((void *)ptr == NULL) && ((unsigned long)ptr != 0))
 		return (ft_putstr("(nil)"));
-	hexa_base = "0123456789ABCDEF";
 	if (verif == 0)
 		len += ft_putstr("0x");
 	if (ptr > 15)
@@ -31,9 +31,9 @@ int	ft_int_to_hex(unsigned long ptr, int verif, int len)
 {
 	char			*hexa_base;
 
+	hexa_base = "0123456789abcdef";
 	if (ptr == 0 && verif != 1)
 		return (ft_putstr("(nil)"));
-	hexa_base = "0123456789abcdef";
 	if (verif == 0)
 		len += ft_putstr("0x");
 	if (ptr > 15)

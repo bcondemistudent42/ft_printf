@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 13:26:48 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 18:33:44 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 19:15:04 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,8 +37,3 @@ int	ft_printf(const char *format, ...)
 	va_end(args);
 	return (len);
 }
-
-// int main()
-// {	
-// 	ft_printf("%x", 0);
-// }

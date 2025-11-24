@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 14:34:25 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 18:07:25 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/24 19:17:11 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,6 @@
 
 # include <unistd.h>
 # include <stdarg.h>
-# include <stdio.h>
-# include <stdint.h>
 
 int	ft_which_format(char c, va_list arg);
 
