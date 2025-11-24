@@ -19,7 +19,7 @@ $(NAME) : $(OBJ)
 
 all : $(NAME)
 
-%.o:    %.c the_header.h
+%.o:    %.c ft_printf.h
 		$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
