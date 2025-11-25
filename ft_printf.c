@@ -6,7 +6,7 @@
 /*   By: bcondemi <bcondemi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 13:26:48 by bcondemi          #+#    #+#             */
-/*   Updated: 2025/11/24 19:15:04 by bcondemi         ###   ########.fr       */
+/*   Updated: 2025/11/25 13:26:10 by bcondemi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ int	ft_printf(const char *format, ...)
 	int		i;
 	int		len;
 
+	if (!format)
+		return (-1);
 	va_start(args, format);
 	i = 0;
 	len = 0;
@@ -26,13 +28,11 @@ int	ft_printf(const char *format, ...)
 		if (format[i] == '%')
 		{
 			len += ft_which_format(format[i + 1], args);
-			i += 2;
-		}
-		else
-		{
-			len += ft_putchar(format[i]);
 			i++;
 		}
+		else
+			len += ft_putchar(format[i]);
+		i++;
 	}
 	va_end(args);
 	return (len);
